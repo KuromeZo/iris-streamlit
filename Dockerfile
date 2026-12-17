@@ -10,14 +10,11 @@ COPY requirements.txt .
 # 4. Install the required Python packages
 RUN pip install --no-cache-dir -r requirements.txt
 
-# 5. Copy the trained machine learning model
-COPY model.joblib .
-
-# 6. Copy the Streamlit application
+# 5. Copy the Streamlit application with the selected model (app/model.joblib, app/model_meta.json)
 COPY app/ ./app/
 
-# 7. Document the port used by Streamlit
+# 6. Document the port used by Streamlit
 EXPOSE 8501
 
-# 8. Start the Streamlit application
+# 7. Start the Streamlit application
 CMD ["streamlit", "run", "app/app.py", "--server.port=8501", "--server.address=0.0.0.0"]

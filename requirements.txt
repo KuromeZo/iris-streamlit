@@ -2,3 +2,4 @@ joblib
 numpy
 scikit-learn
 streamlit
+mlflow==3.18.1

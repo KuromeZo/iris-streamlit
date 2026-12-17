@@ -1,0 +1,15 @@
+{
+  "best_model": "SVM",
+  "metrics": {
+    "accuracy": 0.9667,
+    "f1_macro": 0.9666,
+    "precision_macro": 0.9697,
+    "recall_macro": 0.9667
+  },
+  "test_accuracy": 0.8667,
+  "selection_metric": "f1_macro (validation split)",
+  "mlflow_run_id": "93b28e0d47c447f5b230bc2d44ffd897",
+  "registered_model": "IrisModel",
+  "registry_version": 1,
+  "version": "v1.0.0"
+}

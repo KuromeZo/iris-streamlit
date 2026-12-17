@@ -4,7 +4,7 @@ import joblib
 import numpy as np
 from sklearn.datasets import load_iris
 
-MODEL_PATH = Path(__file__).resolve().parent.parent / "model.joblib"
+MODEL_PATH = Path(__file__).resolve().parent / "model.joblib"
 
 if not MODEL_PATH.is_file():
     raise FileNotFoundError(
